@@ -1,0 +1,5 @@
+google-api-python-client
+textblob
+pandas
+nltk
+python-dotenv
